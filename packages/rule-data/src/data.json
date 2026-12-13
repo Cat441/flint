@@ -32008,6 +32008,12 @@
 			"preset": "logical",
 			"status": "implemented"
 		},
+		"biome": [
+			{
+				"name": "noUselessBind",
+				"url": "https://biomejs.dev/linter/rules/no-useless-bind/javascript/"
+			}
+		],
 		"eslint": [
 			{
 				"name": "no-extra-bind",
@@ -32478,6 +32484,12 @@
 			"plugin": "ts",
 			"preset": "stylistic"
 		},
+		"biome": [
+			{
+				"name": "noUselessNestedTernary",
+				"url": "https://biomejs.dev/linter/rules/no-useless-nested-ternary/javascript/"
+			}
+		],
 		"eslint": [
 			{
 				"name": "unicorn/no-unnecessary-nested-ternary",
